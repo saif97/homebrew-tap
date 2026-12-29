@@ -16,6 +16,13 @@ class Tuivir < Formula
     end
   end
 
+  on_linux do
+    on_intel do
+      url "https://github.com/saif97/Tuivir/releases/download/v0.3.0/tuivir-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4db1766aade3f0cae5647c7515110ff16906413fd8b292cd25af0981bce86a4d"
+    end
+  end
+
   def install
     bin.install "tuivir"
   end
